@@ -1,3 +1,17 @@
+# **PROVENANCE NOTICE**
+
+---
+
+**Source Repository and Reference Commit:**  
+https://github.com/JeanSantosReyes/CRUD-Context-React/commit/6dbc96428b79266e88035c847fb7ab2f71790908
+
+**Note:**  
+To comply with double-blind review requirements, this fork’s commit history  
+was anonymized. The transformed and instrumented codes included in this repository  
+were produced from this reference commit.
+
+---
+
 # CRUD with Context
 
 <!-- Extraido de: https://github.dev/oneberto/my-context-app/tree/develop -->
